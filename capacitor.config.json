@@ -1,0 +1,11 @@
+{
+  "appId": "com.yangintuputakip.app",
+  "appName": "Yangın Tüpü Takip",
+  "webDir": "www",
+  "android": { "allowMixedContent": false, "captureInput": true },
+  "ios": { "contentInset": "never" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 600, "backgroundColor": "#16202b", "showSpinner": false },
+    "StatusBar": { "style": "DARK", "backgroundColor": "#16202b" }
+  }
+}
